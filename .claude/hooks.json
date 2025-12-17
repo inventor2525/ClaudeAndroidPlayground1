@@ -1,0 +1,9 @@
+{
+  "hooks": {
+    "pre-commit": {
+      "command": "python3 .claude/hooks/pre-commit.py",
+      "description": "Validates changes against project requirements stored outside the project. Each requirement is checked independently.",
+      "blocking": true
+    }
+  }
+}
